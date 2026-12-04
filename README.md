@@ -1,4 +1,7 @@
-# login-page-mern
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/readme/hero-dark.svg">
+  <img alt="Login: Login and registration on the MERN stack, with JWT." src=".github/readme/hero-light.svg">
+</picture>
 
 User registration and login on the MERN stack, with JWT authentication.
 
